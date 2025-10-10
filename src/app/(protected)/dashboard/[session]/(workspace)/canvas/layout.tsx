@@ -1,9 +1,9 @@
 import React from 'react'
 
-const page = () => {
+const Layout = () => {
   return (
     <div></div>
   )
 }
 
-export default page
+export default Layout
